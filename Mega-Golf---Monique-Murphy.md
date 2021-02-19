@@ -6,7 +6,8 @@ The MegaGolf game consists of three levels that all follow a seasonal theme. The
 Winter level is a very basic and simple layout to start the game. The level has an icy and snowy theme to it while also having a winter colour palette. The obstacle for this game is very simple which includes using a plank of wood as a makeshift ramp to get over the entrance of the igloo. It is a very simple task for the first level an requires the user to focus on not only their aim and alignment but also focus on the strength of their swing as that will determine how many shots it will take to get over the ramp.
 
 **Winter Sketch**
-[[https://github.com/JohnPHealy/mega-golf-MoniqueM93/wikiimages/winter.jpg|alt=winter]]
+![](https://github.com/JohnPHealy/mega-golf-MoniqueM93/blob/master/wikiimages/winter.jpg?raw=true)
+[[https://github.com/JohnPHealy/mega-golf-MoniqueM93/blob/master/wikiimages/winter.jpg?raw=true|alt=winter]]
 
 
 
