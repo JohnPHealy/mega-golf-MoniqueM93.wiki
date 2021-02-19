@@ -16,7 +16,8 @@ The ground of the spring level is not as flat compared to level 1. The spring le
 Level three was a summer based on the scenery of a beach. The colour scheme goes with bright summer colours such as orange, yellow and blue. Much like level two, this is also on a sloped terrain both with more obstacles than the previous levels. The first obstacle is similar to level 2 where the player must pass a sandcastle with opening doors. Again, this requires timing and concentration on strength. Once past the sandcastle obstacle, the player must navigate through several buckets that are buried in the sand. The buckets are at several different places at different rotations. This means that the obstacles have different levels of slopes which leads to different levels of speeds when they are collided with. This will challenge the player to look in the direction when navigating this obstacle. When past the buckets the player must pass the ocean waves, which are animated into the scene. The waves are animated to go in and out and leave very little space between the waves and the rocks. As the waves are curved, they can push the ball in any direction which is where the player must focus on the strengths and positioning to ensure they can get past with very few swings. The level had been adjusted slightly from the sketch to make everything in view and make the swings user friendly.
 
 **Winter Sketch**
-https://drive.google.com/file/d/1_HgEMM7cnxv2FrcRPTMSUkj7fgobCQZe/view?usp=sharing
+
+![](https://drive.google.com/file/d/1_HgEMM7cnxv2FrcRPTMSUkj7fgobCQZe/view?usp=sharing)
 
 **Spring Sketch**
 https://drive.google.com/file/d/1J1FS3wFIkv9KFBQAkIL-EjhMnnhZkciP/view?usp=sharing
