@@ -7,7 +7,6 @@ Winter level is a very basic and simple layout to start the game. The level has 
 
 **Winter Sketch**
 ![](https://github.com/JohnPHealy/mega-golf-MoniqueM93/blob/master/wikiimages/winter.jpg?raw=true)
-[[https://github.com/JohnPHealy/mega-golf-MoniqueM93/blob/master/wikiimages/winter.jpg?raw=true|alt=winter]]
 
 
 
